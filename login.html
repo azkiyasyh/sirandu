@@ -168,15 +168,11 @@
             }
         }
         
-        // Auto-detect if we already have session
+        // Auto-detect if an admin session already exists
         window.onload = function() {
             const session = DB.get("sirandu_session");
-            if (session) {
-                if (session.role === "admin") {
-                    window.location.href = "dashboard.html";
-                } else {
-                    window.location.href = "index.html";
-                }
+            if (session && session.role === "admin") {
+                window.location.href = "dashboard.html";
             }
         };
     </script>
