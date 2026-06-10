@@ -1,4 +1,4 @@
-﻿document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function() {
     // Render shared components
     if (document.getElementById("navbar")) {
         renderNavbar();
@@ -50,7 +50,10 @@ function renderNavbar() {
             actionsHtml = `
                 <div class="d-flex align-items-center position-relative me-3">
                     <button class="btn btn-outline-secondary btn-sm position-relative" id="bellBtn" type="button">🔔${badgeHtml}</button>
-                    <div class="notif-dropdown" id="notifDropdown"></div>
+                    <div class="notif-dropdown" id="notifDropdown">
+                        <div class="notif-header">Pusat Pemberitahuan</div>
+                        <div class="notif-list" id="notifList"><!-- Injected by JavaScript --></div>
+                    </div>
                 </div>
                 <div class="d-flex align-items-center user-menu">
                     <button class="btn btn-outline-secondary btn-sm rounded-circle me-2" id="userMenuBtn" type="button">${initials}</button>
